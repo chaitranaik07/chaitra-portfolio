@@ -1,45 +1,47 @@
-# 🌐 Chaitra Naik — Portfolio Website
+# 🌐 **Chaitra Naik — Personal Portfolio Website**
 
-A modern, responsive, and clean personal portfolio website showcasing my skills, projects, and contact information.  
-Designed to provide recruiters and collaborators a quick overview of my work and background.
-
----
-
-## ✨ Features
-
-- 🎨 Clean and modern UI design  
-- 📱 Fully responsive across all devices  
-- 🧠 About Me section with skills & achievements  
-- 💼 Portfolio section showcasing projects  
-- 📬 Contact section with direct links  
+A sleek, modern, and fully responsive personal portfolio website built to highlight my skills, projects, and professional journey.  
+Designed with a strong focus on clean UI, smooth experience, and clear presentation of work.
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ **Key Highlights**
 
-- **Frontend:** HTML, CSS, JavaScript  
-- **Styling:** Pure CSS (No external frameworks)  
-- **Hosting:** Netlify  
-
----
-
-## 🚀 Live Demo
-
-👉 **View Portfolio**  
-🔗 https://chaitra-naik-portfolio.netlify.app/
+- 🎨 Polished and modern user interface  
+- 📱 Fully responsive design optimized for all devices  
+- 🧩 Structured layout with dedicated sections: Home, About, Skills, Projects, Contact  
+- ⚡ Lightweight website with fast loading performance  
+- 🌍 Hosted and deployed using Netlify  
 
 ---
 
-## 📬 Contact
+## 🛠️ **Tech Stack**
 
-If you’d like to connect, feel free to reach out:
+| Category      | Technologies Used               |
+|---------------|---------------------------------|
+| **Frontend**  | HTML, CSS, JavaScript           |
+| **Styling**   | Pure Custom CSS (No frameworks) |
+| **Deployment**| Netlify                         |
 
-- 📞 **Phone:** +91 9535857615  
+---
+
+## 🚀 **Live Demo**
+
+👉 **Portfolio Link:**  
+https://chaitra-naik-portfolio.netlify.app/
+
+---
+
+## 📬 **Contact**
+
+If you'd like to connect or collaborate, feel free to reach out:
+
 - 📧 **Email:** naikchaitra2005@gmail.com  
 - 📍 **Location:** Bengaluru, India  
 - 🔗 **LinkedIn:** https://linkedin.com/in/chaitra-n  
 
 ---
 
-## 📂 Project Structure
 
+cd <repo-name>
+open index.html
