@@ -1,47 +1,25 @@
-# 🌐 **Chaitra Naik — Personal Portfolio Website**
+# Chaitra Naik — Personal Portfolio
 
-A sleek, modern, and fully responsive personal portfolio website built to highlight my skills, projects, and professional journey.  
-Designed with a strong focus on clean UI, smooth experience, and clear presentation of work.
+A responsive, static portfolio website presenting Chaitra Naik's skills, education, developer projects and contact links.
 
----
+## Run locally
 
-## ✨ **Key Highlights**
+```bash
+git clone https://github.com/chaitranaik07/chaitra-portfolio.git
+cd chaitra-portfolio
+python -m http.server 8000 --bind 127.0.0.1
+```
 
-- 🎨 Polished and modern user interface  
-- 📱 Fully responsive design optimized for all devices  
-- 🧩 Structured layout with dedicated sections: Home, About, Skills, Projects, Contact  
-- ⚡ Lightweight website with fast loading performance  
-- 🌍 Hosted and deployed using Netlify  
+Open http://localhost:8000.
 
----
+## Stack
 
-## 🛠️ **Tech Stack**
+HTML, CSS, JavaScript, Tailwind CSS via CDN, Lucide icons and AOS animations. The current version is a static site with no package installation or backend requirement. External CDN assets require a network connection.
 
-| Category      | Technologies Used               |
-|---------------|---------------------------------|
-| **Frontend**  | HTML, CSS, JavaScript           |
-| **Styling**   | Pure Custom CSS (No frameworks) |
-| **Deployment**| Netlify                         |
+## Links
 
----
+- [GitHub profile and projects](https://github.com/chaitranaik07)
+- [Portfolio site](https://chaitra-naik-portfolio.netlify.app/)
+- [LinkedIn](https://linkedin.com/in/chaitra-n0721)
 
-## 🚀 **Live Demo**
-
-👉 **Portfolio Link:**  
-https://chaitra-naik-portfolio.netlify.app/
-
----
-
-## 📬 **Contact**
-
-If you'd like to connect or collaborate, feel free to reach out:
-
-- 📧 **Email:** naikchaitra2005@gmail.com  
-- 📍 **Location:** Bengaluru, India  
-- 🔗 **LinkedIn:** https://linkedin.com/in/chaitra-n  
-
----
-
-
-cd <repo-name>
-open index.html
+The exact repository connected to the live Netlify site has not been verified.
